@@ -1,0 +1,7 @@
+# Python cache 
+src/__pycache__/
+*.pyc
+
+
+# Sensitive data
+src/db_connection.py
